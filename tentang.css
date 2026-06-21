@@ -1,0 +1,116 @@
+.hero-card{
+    background:#377998;
+    border-radius:15px;
+    padding:30px;
+
+    display:flex;
+    align-items:center;
+    gap:30px;
+
+    color:white;
+
+    margin-bottom:20px;
+}
+
+.avatar{
+    width:140px;
+    height:140px;
+
+    min-width:140px;
+
+    overflow:hidden;
+
+    border-radius:50%;
+
+    border:3px solid #14b8a6;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.avatar img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:22px;
+    margin-bottom:8px;
+}
+
+.hero-text h3{
+    font-size:12px;
+    color:#14b8a6;
+    margin-bottom:12px;
+}
+
+.hero-text p{
+    font-size:12px;
+    line-height:1.7;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:30px;
+}
+
+.tag{
+    padding:8px 15px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:500;
+}
+
+.html{
+    background:#c7f9e8;
+}
+
+.js{
+    background:#c7d2fe;
+}
+
+.php{
+    background:#fbcfe8;
+}
+
+.mysql{
+    background:#bfdbfe;
+}
+
+.office{
+    background:#fde68a;
+}
+
+.canva{
+    background:#e5e7eb;
+}
+
+.harapan{
+    padding-left:20px;
+}
+
+.harapan li{
+    margin-bottom:20px;
+    line-height:1.8;
+    font-size:12px;
+}
+
+@media(max-width:768px){
+
+    .hero-card{
+        flex-direction:column;
+        text-align:center;
+    }
+
+}
